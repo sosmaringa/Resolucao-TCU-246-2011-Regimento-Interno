@@ -1,5 +1,7 @@
 # Resolução-TCU nº 246, de 2011 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Resolução-TCU nº 246, de 30 de novembro de 2011 (altera o Regimento Interno do Tribunal de Contas da União, aprovado pela Resolução-TCU nº 155, de 4 de dezembro de 2002) — texto consolidado, edição de 2025 do TCU, com alterações até a Resolução-TCU nº 375, de 26 de fevereiro de 2025, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Resolucao-TCU-246-2011-Regimento-Interno/
