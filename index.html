@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resolução-TCU nº 246, de 2011 — Áudio completo</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 32px 20px; background: #eff6ff; color: #333; }
+h1 { text-align: center; }
+p.intro { text-align: center; }
+.parte { background: #fff; border: 2px solid #2563eb; border-radius: 16px; padding: 20px; margin: 20px 0; }
+.parte h2 { margin: 0 0 8px 0; }
+.parte p { margin: 0 0 12px 0; color: #555; }
+audio { width: 100%; }
+.trecho { font-size: 14px; color: #2563eb; margin: 8px 0 0 0; }
+a.baixar { display: inline-block; margin-top: 12px; color: #2563eb; }
+</style>
+</head>
+<body>
+<h1>⚖️ Resolução-TCU nº 246, de 2011</h1>
+<p class="intro">Regimento Interno do TCU em áudio — 4h38m no total, do art. 1º ao art. 299, incluindo os artigos com sufixo de letra (152A a 152F, 179-A, 179-B, 188-A, 292-A, 298-A e 298-B), em 3 partes.</p>
+
+<div class="parte">
+<h2>Parte 1 de 3 — 1h32m</h2>
+<p>Do Artigo um. ao Artigo noventa e sete., aproximadamente.</p>
+<audio controls preload="none" id="audio-1"></audio>
+<p class="trecho" id="trecho-1">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="resolucao-tcu-246-parte-1-de-3.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<div class="parte">
+<h2>Parte 2 de 3 — 1h32m</h2>
+<p>Do Artigo noventa e sete. ao Artigo duzentos e três., aproximadamente.</p>
+<audio controls preload="none" id="audio-2"></audio>
+<p class="trecho" id="trecho-2">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="resolucao-tcu-246-parte-2-de-3.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<div class="parte">
+<h2>Parte 3 de 3 — 1h32m</h2>
+<p>Do Artigo duzentos e três. ao Artigo duzentos e noventa e nove. (final), aproximadamente.</p>
+<audio controls preload="none" id="audio-3"></audio>
+<p class="trecho" id="trecho-3">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="resolucao-tcu-246-parte-3-de-3.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<p class="intro">Texto oficial: Resolução-TCU nº 246, de 30 de novembro de 2011 (altera o Regimento Interno do Tribunal de Contas da União, aprovado pela Resolução-TCU nº 155, de 4 de dezembro de 2002) — texto consolidado, edição de 2025 do TCU, com alterações até a Resolução-TCU nº 375, de 26 de fevereiro de 2025. Os 19 itens revogados (9 artigos, 7 parágrafos e 3 incisos) são anunciados como "Revogado"; as notas editoriais de alteração (NR, AC e a resolução alteradora) não foram lidas. O índice de assuntos e os apêndices da edição (Lei Orgânica do TCU e dispositivos da Constituição) não fazem parte do Regimento e não foram lidos.</p>
+
+<script>
+function montarParte(n, arquivos) {
+  var audio = document.getElementById('audio-' + n);
+  var rotulo = document.getElementById('trecho-' + n);
+  var i = 0;
+  audio.src = arquivos[0];
+  audio.addEventListener('ended', function () {
+    if (i + 1 < arquivos.length) {
+      i++;
+      audio.src = arquivos[i];
+      rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — continuando a parte ' + n + '.';
+      audio.play();
+    } else {
+      rotulo.textContent = 'Parte ' + n + ' terminada.';
+    }
+  });
+  audio.addEventListener('play', function () {
+    rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — tocando.';
+  });
+}
+montarParte(1, ['resolucao-tcu-246-parte-1-de-3.mp3']);
+montarParte(2, ['resolucao-tcu-246-parte-2-de-3.mp3']);
+montarParte(3, ['resolucao-tcu-246-parte-3-de-3.mp3']);
+</script>
+</body>
+</html>
